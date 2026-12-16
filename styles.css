@@ -127,12 +127,6 @@ a { color: inherit; text-decoration: none; }
 .project-grid article:first-child { border-left: 1px solid var(--line); }
 .project-index { color: var(--muted); font: 700 12px monospace; }
 .project-type { margin: 70px 0 10px; color: var(--green); font-size: 11px; font-weight: 800; text-transform: uppercase; }
-.project-gallery { display: grid; grid-template-columns: 1.35fr 1fr; grid-auto-rows: 118px; gap: 6px; margin: 14px 0 16px; overflow: hidden; background: var(--line); }
-.project-gallery img { width: 100%; height: 100%; display: block; object-fit: cover; }
-.project-gallery img:first-child { grid-row: 1 / 3; }
-.project-gallery img:not(:first-child) { object-fit: contain; background: #eef1ed; }
-.project-image { height: 176px; margin: 14px 0 16px; border: 1px solid var(--line); overflow: hidden; background: #eef1ed; }
-.project-image img { width: 100%; height: 100%; display: block; object-fit: cover; }
 .project-grid h3 { margin: 0; max-width: 300px; font: 800 28px/1.1 "Manrope", sans-serif; letter-spacing: -1.5px; }
 .project-grid article > p:not(.project-type) { color: var(--muted); font-size: 14px; line-height: 1.65; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
