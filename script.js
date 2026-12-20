@@ -290,7 +290,7 @@
   sync();
 })();
 
-// Music: the YouTube player loads only after a click, and stays visible while it plays.
+// Music: the video loads only after a click, and stays visible while it plays.
 (() => {
   const toggle = document.getElementById('music-toggle');
   const panel = document.getElementById('music');
@@ -298,14 +298,17 @@
   const slot = panel.querySelector('.music-frame');
 
   function set(on) {
+    slot.querySelector('video')?.pause();
     slot.replaceChildren();
     if (on) {
-      const player = document.createElement('iframe');
-      player.title = 'YouTube: GODS ft. NewJeans (Thereon Remix)';
-      player.allow = 'autoplay; encrypted-media; picture-in-picture';
-      player.referrerPolicy = 'strict-origin-when-cross-origin';
-      player.src = 'https://www.youtube-nocookie.com/embed/a2mEGoCZEzU?autoplay=1&playsinline=1&rel=0';
+      const player = document.createElement('video');
+      player.src = 'e20c1d1b-cb27-4262-8b3a-2b38228df1e7.mp4';
+      player.controls = true;
+      player.loop = true;
+      player.playsInline = true;
+      player.setAttribute('aria-label', 'Background music');
       slot.append(player);
+      player.play().catch(() => {}); // If the browser blocks playback, the controls still work.
     }
     panel.hidden = !on;
     toggle.textContent = on ? '♪ Stop music' : '♪ Play music';
