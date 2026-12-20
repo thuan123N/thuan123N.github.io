@@ -53,9 +53,11 @@ a { color: inherit; text-decoration: none; }
 .hero h1 em { font-style: normal; }
 .intro { max-width: 520px; margin: 26px 0 0; color: var(--muted); font-size: 18px; line-height: 1.6; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
-.button { height: 48px; display: inline-flex; align-items: center; padding: 0 20px; border: 1px solid #465055; font-size: 14px; font-weight: 700; }
+.button { height: 48px; display: inline-flex; align-items: center; padding: 0 20px; border: 1px solid #465055; font: 700 14px "DM Sans", sans-serif; }
+button.button { background: transparent; color: inherit; cursor: pointer; }
+.button[hidden] { display: none; }
 .button.primary { background: var(--text); border-color: var(--text); color: var(--bg); }
-.button:hover { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.button:hover, button.button:hover { background: var(--accent); border-color: var(--accent); color: var(--bg); }
 
 .scan { position: relative; width: 100%; max-width: 620px; aspect-ratio: 1; margin: 0 auto; }
 .scan canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
@@ -136,6 +138,13 @@ a { color: inherit; text-decoration: none; }
 .contact-links a:hover { border-color: var(--accent); color: var(--accent); }
 
 footer { min-height: 68px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 16px; padding: 16px var(--gutter); border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+
+.music { position: fixed; right: 16px; bottom: 16px; z-index: 30; width: min(320px, calc(100vw - 32px)); border: 1px solid #465055; background: var(--surface); }
+.music[hidden] { display: none; }
+.music-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-left: 12px; font-size: 13px; }
+.music-bar button { flex: none; height: 40px; padding: 0 14px; border: 0; border-left: 1px solid var(--line); background: transparent; color: var(--accent); font: 700 13px "DM Sans", sans-serif; cursor: pointer; }
+.music-bar button:hover { background: var(--accent); color: var(--bg); }
+.music iframe { display: block; width: 100%; height: 200px; border: 0; }
 
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1fr; padding-top: 56px; }
