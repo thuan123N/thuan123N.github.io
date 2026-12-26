@@ -97,7 +97,7 @@ button.button { background: transparent; color: inherit; cursor: pointer; }
 .role li::marker { color: var(--muted); }
 
 .projects, .skills { border-top: 1px solid var(--line); }
-.project-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 /* Four corner brackets, drawn as background strokes. */
 .project-grid article {
   --c: #465055;
